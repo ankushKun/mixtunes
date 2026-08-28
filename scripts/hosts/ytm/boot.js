@@ -3,7 +3,8 @@
  * theme into a boot background, and kick off stylesheet downloads early.
  */
 (() => {
-  const OVERLAY_PREF_KEY = "ytunes-overlay";
+  const OVERLAY_PREF_KEY = "ytunes-overlay:ytm";
+  const OVERLAY_PREF_LEGACY = "ytunes-overlay";
   const BOOT_THEME_KEY = "ytunes-boot-theme";
   const ESCAPE = "newytm";
   const INLINE_ID = "ytunes-boot-inline";
@@ -20,7 +21,9 @@
 
   function prefEnabled() {
     try {
-      const value = localStorage.getItem(OVERLAY_PREF_KEY);
+      const value =
+        localStorage.getItem(OVERLAY_PREF_KEY) ??
+        localStorage.getItem(OVERLAY_PREF_LEGACY);
       if (value === null) return true;
       return value !== "0" && value !== "false";
     } catch {
