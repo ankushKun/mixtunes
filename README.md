@@ -8,6 +8,8 @@ A free browser extension that themes the streaming sites you already use with a 
 
 [Website](https://ankush.one/mixtunes/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kaeebfmnanocpkfedmfgbkgjlihenjpm) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mixtunes/) · [Releases](https://github.com/ankushKun/mixtunes/releases) · [Privacy](https://ankush.one/mixtunes/privacy.html)
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ankushKun) [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/ankushkun) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ankushkun)
+
 <p align="center">
   <img src="docs/assets/shot-coverflow.jpg" alt="Mixtunes theme on YouTube Music: Cover Flow" width="920" />
 </p>
