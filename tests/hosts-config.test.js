@@ -155,7 +155,7 @@ function testManifestOriginsMatch() {
   assert.ok(sitePing, "manifest must ping the website regardless of install source");
   assert.deepStrictEqual(
     sitePing.matches,
-    ["https://ankush.one/*", "http://localhost/*", "http://127.0.0.1/*"],
+    ["https://ankushkun.com/*", "http://localhost/*", "http://127.0.0.1/*"],
     "store-ping must run on the site and local preview"
   );
   manifest.content_scripts.forEach((block, index) => {
@@ -393,7 +393,7 @@ function testManifestStoreReady() {
   assert.ok(versions.checkedAt, "versions.json needs checkedAt");
   assert.deepStrictEqual(
     manifest.externally_connectable.matches,
-    ["https://ankush.one/*", "http://localhost/*", "http://127.0.0.1/*"],
+    ["https://ankushkun.com/*", "http://localhost/*", "http://127.0.0.1/*"],
     "externally_connectable must allow the site and local preview only"
   );
   assert.ok(
@@ -521,7 +521,7 @@ function testPackExcludesStoreAndZips() {
   assert.ok(chromiumPing, "Chromium pack must inject store-ping.js on the website");
   assert.deepStrictEqual(
     chromiumPing.matches,
-    ["https://ankush.one/*", "http://localhost/*", "http://127.0.0.1/*"]
+    ["https://ankushkun.com/*", "http://localhost/*", "http://127.0.0.1/*"]
   );
   assert.ok(
     !listing.split("\n").some((line) => /(^|\/)\.DS_Store$/.test(line) || line.includes("__MACOSX")),
@@ -549,7 +549,7 @@ function testPackExcludesStoreAndZips() {
     (block.js || []).includes("scripts/store-ping.js")
   );
   assert.ok(sitePing, "Firefox pack must inject store-ping.js on the website");
-  assert.deepStrictEqual(sitePing.matches, ["https://ankush.one/*"]);
+  assert.deepStrictEqual(sitePing.matches, ["https://ankushkun.com/*"]);
   assert.ok(
     ffListing.split("\n").some((line) => line.includes("store-ping.js")),
     "Firefox zip must include store-ping.js"

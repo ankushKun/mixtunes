@@ -2500,7 +2500,7 @@ function bindShell(root) {
   root.querySelector(".ytunes-status-credit")?.addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();
-    window.open("https://ankush.one", "_blank", "noopener,noreferrer");
+    window.open("https://ankushkun.com", "_blank", "noopener,noreferrer");
   });
   root.querySelector("#ytunes-prefs-original")?.addEventListener("click", async () => {
     try {

@@ -4,14 +4,14 @@
 
 ## Product
 
-- Homepage: https://ankush.one/mixtunes/
+- Homepage: https://ankushkun.com/mixtunes/
 - Chrome Web Store: https://chromewebstore.google.com/detail/kaeebfmnanocpkfedmfgbkgjlihenjpm
 - Firefox Add-ons: https://addons.mozilla.org/firefox/addon/mixtunes/
 - Source: https://github.com/ankushKun/mixtunes
 - Releases / manual install: https://github.com/ankushKun/mixtunes/releases
-- Privacy: https://ankush.one/mixtunes/privacy.html
-- Terms: https://ankush.one/mixtunes/terms.html
-- Support: https://ankush.one/mixtunes/support.html
+- Privacy: https://ankushkun.com/mixtunes/privacy.html
+- Terms: https://ankushkun.com/mixtunes/terms.html
+- Support: https://ankushkun.com/mixtunes/support.html
 
 ## What it does
 
@@ -35,9 +35,9 @@
 ## Install
 
 1. Prefer the Chrome Web Store (https://chromewebstore.google.com/detail/kaeebfmnanocpkfedmfgbkgjlihenjpm) or Firefox Add-ons (https://addons.mozilla.org/firefox/addon/mixtunes/).
-2. Or download a release zip from GitHub and load it unpacked (Chrome-family) or as a temporary add-on (Firefox). Steps: https://ankush.one/mixtunes/#install
+2. Or download a release zip from GitHub and load it unpacked (Chrome-family) or as a temporary add-on (Firefox). Steps: https://ankushkun.com/mixtunes/#install
 3. Open a supported player site while signed in (YouTube Music today: https://music.youtube.com).
 
 ## Author
 
-Ankush Singh - https://ankush.one - https://github.com/ankushKun
+Ankush Singh - https://ankushkun.com - https://github.com/ankushKun

@@ -1,6 +1,6 @@
 /**
  * Tell the Mixtunes website which build is installed.
- * Runs on ankush.one (and local preview in Chromium) so store, GitHub zip,
+ * Runs on ankushkun.com (and local preview in Chromium) so store, GitHub zip,
  * and unpacked loads all report the same way — the extension id does not matter.
  */
 (function () {
