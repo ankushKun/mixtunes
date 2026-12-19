@@ -3,7 +3,7 @@
   "name": "Mixtunes",
   "version": "0.2.0",
   "description": "Classic iTunes theme for Spotify, YouTube Music, SoundCloud and Apple Music",
-  "homepage_url": "https://ankush.one/mixtunes/",
+  "homepage_url": "https://ankushkun.com/mixtunes/",
   "minimum_chrome_version": "121",
   "browser_specific_settings": {
     "gecko": {
@@ -102,7 +102,7 @@
     },
     {
       "matches": [
-        "https://ankush.one/*",
+        "https://ankushkun.com/*",
         "http://localhost/*",
         "http://127.0.0.1/*"
       ],
@@ -131,7 +131,7 @@
   },
   "externally_connectable": {
     "matches": [
-      "https://ankush.one/*",
+      "https://ankushkun.com/*",
       "http://localhost/*",
       "http://127.0.0.1/*"
     ]

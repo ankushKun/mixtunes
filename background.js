@@ -36,7 +36,7 @@ function isSiteSender(url) {
   if (!url) return false;
   try {
     const parsed = new URL(url);
-    if (parsed.protocol === "https:" && parsed.hostname === "ankush.one") {
+    if (parsed.protocol === "https:" && parsed.hostname === "ankushkun.com") {
       return true;
     }
     return (

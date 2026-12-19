@@ -128,11 +128,11 @@ function patchFirefox(dir) {
   manifest.content_scripts = manifest.content_scripts.map((block) => {
     if (!(block.js || []).includes("scripts/store-ping.js")) return block;
     foundPing = true;
-    return Object.assign({}, block, { matches: ["https://ankush.one/*"] });
+    return Object.assign({}, block, { matches: ["https://ankushkun.com/*"] });
   });
   if (!foundPing) {
     manifest.content_scripts.push({
-      matches: ["https://ankush.one/*"],
+      matches: ["https://ankushkun.com/*"],
       js: ["scripts/store-ping.js"],
       run_at: "document_idle",
     });

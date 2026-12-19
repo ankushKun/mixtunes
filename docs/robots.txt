@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # Plain-language product context for answer engines and LLM crawlers
-# https://ankush.one/mixtunes/llms.txt
+# https://ankushkun.com/mixtunes/llms.txt
 
-Sitemap: https://ankush.one/mixtunes/sitemap.xml
+Sitemap: https://ankushkun.com/mixtunes/sitemap.xml

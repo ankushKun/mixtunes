@@ -6,7 +6,7 @@ A free browser extension that themes the streaming sites you already use with a 
 
 **YouTube Music works today.** Spotify, Apple Music, and SoundCloud are under development.
 
-[Website](https://ankush.one/mixtunes/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kaeebfmnanocpkfedmfgbkgjlihenjpm) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mixtunes/) · [Releases](https://github.com/ankushKun/mixtunes/releases) · [Privacy](https://ankush.one/mixtunes/privacy.html)
+[Website](https://ankushkun.com/mixtunes/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kaeebfmnanocpkfedmfgbkgjlihenjpm) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mixtunes/) · [Releases](https://github.com/ankushKun/mixtunes/releases) · [Privacy](https://ankushkun.com/mixtunes/privacy.html)
 
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ankushKun) [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/ankushkun) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ankushkun)
 
@@ -78,8 +78,8 @@ python3 -m http.server 4173 --directory docs
 
 ## Privacy
 
-- **Extension:** preferences in `chrome.storage.local` only; no analytics SDK; player API calls go to the host (YouTube today), not to Mixtunes. On [ankush.one/mixtunes](https://ankush.one/mixtunes/) the extension may report its version in that tab so the page can show it.
-- **Website:** [ankush.one/mixtunes](https://ankush.one/mixtunes/) may use PostHog for page/install analytics, with an opt-out on the [privacy policy](https://ankush.one/mixtunes/privacy.html). The installed-version check is not sent to PostHog.
+- **Extension:** preferences in `chrome.storage.local` only; no analytics SDK; player API calls go to the host (YouTube today), not to Mixtunes. On [ankushkun.com/mixtunes](https://ankushkun.com/mixtunes/) the extension may report its version in that tab so the page can show it.
+- **Website:** [ankushkun.com/mixtunes](https://ankushkun.com/mixtunes/) may use PostHog for page/install analytics, with an opt-out on the [privacy policy](https://ankushkun.com/mixtunes/privacy.html). The installed-version check is not sent to PostHog.
 
 ## Disclaimer
 
